@@ -16,7 +16,8 @@ body {
 }
 
 .container {
-  width: 40em;
+  min-width: 40em;
+  max-width: 108.5em;
   margin: 0 auto;
   background-color: #fff;
 }
@@ -25,7 +26,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.8em 2.4em;
+  padding: 1.8em 1.5em;
 }
 
 .header-text {
@@ -33,7 +34,7 @@ header {
   gap: 0.3em;
   align-items: center;
   color: #0e0e0e;
-  font-size: 1.3em;
+  font-size: 1.3rem;
   font-weight: bold;
 }
 .header-nav ul {
@@ -45,7 +46,7 @@ header {
 .header-nav a {
   text-decoration: none;
   color: #090909;
-  font-size: 1.2em;
+  font-size: 1.2rem;
   font-weight: 600;
 }
 
@@ -55,30 +56,42 @@ header {
   margin-bottom: 3.5em;
 }
 
+.hero a {
+  text-decoration: none;
+  color: #fff;
+}
+
 .hero-div {
+  max-width: 69em;
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: end;
   gap: 0.8em;
   padding: 0 2em 2.5em;
-  text-decoration: none;
-  color: #fff;
 }
 
 .hero-date {
-  font-size: 1.2em;
+  font-size: 1.2rem;
 }
 .hero-title {
-  font-size: 3.2em;
+  font-size: 3.2rem;
   letter-spacing: -0.04em;
   line-height: 1.1;
 }
 .hero-body {
-  font-size: 1.6em;
+  font-size: 1.6rem;
 }
 
-.post {
+.flex-article {
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 98em;
+}
+
+.post,
+.user-section {
   width: 37em;
   margin: 0 auto 4em;
   display: flex;
@@ -96,16 +109,16 @@ header {
 }
 
 .post-date {
-  font-size: 1.4em;
+  font-size: 1.4rem;
 }
 .post-title {
   color: #141414;
-  font-size: 2.4em;
+  font-size: 2.4rem;
   line-height: 1.1;
 }
 .post-body {
   color: #505050;
-  font-size: 1.6em;
+  font-size: 1.6rem;
   line-height: 1.25;
 }
 
@@ -118,14 +131,284 @@ header {
 
 .footer-title {
   color: #ececec;
-  font-size: 1.2em;
+  font-size: 1.2rem;
   line-height: 1.1;
   letter-spacing: -0.04em;
   margin-bottom: 0.3em;
   font-weight: bold;
 }
 .footer-copyright {
-  font-size: 1.2em;
+  font-size: 1.2rem;
   line-height: 1.25;
   color: #d7d7d7;
+}
+
+/* Active article style */
+
+.main-hero {
+  padding-top: 3em;
+}
+
+.active-post {
+  gap: 1.5em;
+}
+
+.active-post-date {
+  font-size: 1.2rem;
+}
+
+.active-post-title {
+  font-size: 3.2rem;
+}
+
+.active-post-text {
+  font-size: 1.6rem;
+}
+
+.active-post-img {
+  margin: 3.5rem auto;
+  border-radius: 5px;
+}
+
+.active-post-subheader {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.active-post-text {
+  font-size: 1.6rem;
+}
+
+.recent-posts {
+  margin: 5rem 0 2.5rem;
+  text-align: center;
+}
+
+/* About me page style */
+.main-about-me {
+  padding-top: 2.5em;
+  background-color: #fafafa;
+}
+
+.user-section {
+  gap: 0;
+}
+
+.user-section-img {
+  width: 18rem;
+  margin: 0 auto 2.5em;
+}
+
+.user-section-title {
+  font-size: 3.4rem;
+  line-height: 1.1;
+  margin-bottom: 0.471em;
+}
+
+.user-section-text,
+.user-section-subheader {
+  font-size: 1.6em;
+  margin-bottom: 1em;
+}
+
+.after-title {
+  margin-bottom: 3.125em;
+}
+
+/* =========================
+         MEDIA QUERY 
+============================*/
+
+@media (min-width: 740px) {
+  header {
+    padding: 2.4em 5em;
+  }
+
+  .header-nav a {
+    font-size: 1.6rem;
+  }
+
+  .post {
+    width: 30em;
+  }
+
+  .hero-div {
+    padding: 0 0 6em 5em;
+  }
+
+  .hero {
+    background: no-repeat 50% 100% / cover url("images/blog-image-hero.png");
+  }
+
+  .hero-date {
+    font-size: 1.6rem;
+  }
+
+  .hero-body {
+    letter-spacing: 0.2px;
+  }
+  .hero-title {
+    font-size: 4em;
+  }
+
+  /* Active article style */
+  .main-hero {
+    background-color: #fafafa;
+    padding-top: 7em;
+  }
+
+  .active-post-header,
+  .about-me-header {
+    margin: 0 auto;
+    width: 70em;
+    padding: 2.4em 0;
+  }
+
+  .active-post {
+    width: 70em;
+    margin: 0 auto 7em;
+  }
+
+  .active-post-date,
+  .active-post-text {
+    font-size: 1.8rem;
+    padding: 0 3.72em;
+  }
+  .active-post-title {
+    font-size: 3.6rem;
+    padding: 0 1.86em;
+  }
+
+  .active-post-subheader {
+    font-size: 2.4rem;
+    padding: 0 2.79em;
+  }
+
+  .post-selected {
+    justify-content: space-evenly;
+    width: 70em;
+    gap: 1em;
+  }
+
+  .post-selected .post {
+    width: 20em;
+    margin: 0 0 4em;
+  }
+
+  .recent-posts {
+    font-size: 2.4rem;
+  }
+
+  /* Abut me page style*/
+
+  .main-about-me {
+    padding-top: 9em;
+  }
+
+  .user-section {
+    width: 70em;
+  }
+
+  .user-section-img {
+    margin: 0;
+  }
+
+  .user-section-presention {
+    display: flex;
+    margin-bottom: 6.5em;
+  }
+  .user-section-presentation-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 3.3em;
+  }
+
+  .user-section-title {
+    font-size: 3rem;
+  }
+
+  .after-title {
+    margin: 0;
+  }
+
+  .user-section-container-text {
+    margin-left: 6.8em;
+  }
+}
+
+@media (min-width: 1085px) {
+  /* Active article style */
+  .active-post-header,
+  .about-me-header {
+    width: 100%;
+    padding: 2.4em 5em;
+  }
+
+  .active-post {
+    width: 98em;
+  }
+
+  .active-post-date,
+  .active-post-text {
+    font-size: 1.8rem;
+    padding: 0 3.72em;
+  }
+  .active-post-title {
+    font-size: 3.6rem;
+    padding: 0 1.86em;
+  }
+
+  .active-post-subheader {
+    font-size: 2.4rem;
+    padding: 0 2.79em;
+  }
+
+  .post-selected {
+    justify-content: space-between;
+    width: 98em;
+    gap: 2.6em;
+  }
+
+  .post-selected .post {
+    width: 30em;
+    margin: 0 0 4em;
+  }
+
+  /* Abut me page style*/
+
+  .user-section {
+    width: 98em;
+  }
+
+  .user-section-img {
+    margin: 0;
+  }
+
+  .user-section-presention {
+    display: flex;
+    margin-bottom: 6.5em;
+  }
+  .user-section-presentation-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 3.3em;
+  }
+
+  .user-section-title {
+    font-size: 3.6rem;
+  }
+
+  .after-title {
+    margin: 0;
+  }
+
+  .user-section-container-text {
+    margin-left: 6.8em;
+  }
+
+  .user-section-subheader {
+    font-size: 2rem;
+  }
 }
